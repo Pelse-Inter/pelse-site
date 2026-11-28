@@ -15,6 +15,7 @@ export default function Header() {
         <nav className="nav" aria-label="Navigation principale">
           <Link className="nav__lien nav__lien--toujours" href="/visite/">Découvrir</Link>
           <a className="nav__lien" href="/#parcours">Fonctionnalités</a>
+          <a className="nav__lien nav__lien--large" href="/#cerfa">Cerfa</a>
           <a className="nav__lien" href="/#tarif">Tarif</a>
           <Link className="nav__lien nav__lien--large" href="/faq/">Questions</Link>
           <a className="nav__lien nav__lien--large" href={APP}>Se connecter</a>

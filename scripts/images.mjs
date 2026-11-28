@@ -44,6 +44,7 @@ const ORIGINES = {
   "bureau-import": "1-bureau/22-import-clients",
   "theme-sombre": "4-themes/bureau-accueil-sombre",
   "tel-accueil": "2-mobile-dirigeant/01-accueil",        "tel-devis": "2-mobile-dirigeant/04-devis",
+  "tel-interventions": "2-mobile-dirigeant/02-interventions", "tel-planning": "2-mobile-dirigeant/03-planning-jour",
   "tel-tech-liste": "3-mobile-technicien/01-mes-interventions",
   "tel-tech-acces": "3-mobile-technicien/02-fiche-acces-digicode",
   "tel-tech-planning": "3-mobile-technicien/03-planning",

@@ -27,11 +27,14 @@
 }
 
 :root {
-  /* L'app, thème clair. */
-  --bg: #f2f3f6;  --sf: #ffffff;  --s2: #e9ebf1;  --bd: #e7eaf0;
+  /* L'app, thème clair — LE BLANC À FILETS depuis le 28/11/2026 : fond
+     blanc, ce qui se pose dessus se dessine par un filet gris, sans ombre ;
+     l'action est bleue (`--acc`, le bleu des boutons de l'app). */
+  --bg: #ffffff;  --sf: #ffffff;  --s2: #f1f1ef;  --bd: #e4e4e1;
   --tx: #18181b;  --t2: #5f6778;  --t3: #646c7d;
-  --sh:   0 1px 2px rgba(20, 30, 60, .04), 0 10px 28px rgba(20, 30, 60, .06);
-  --sh-l: 0 2px 4px rgba(20, 30, 60, .05), 0 30px 70px rgba(20, 30, 60, .13);
+  --acc: #1d4ed8; --acc-h: #1e40af;
+  --sh:   0 0 0 1px var(--bd);
+  --sh-l: 0 0 0 1px var(--bd), 0 24px 60px rgba(20, 30, 60, .10);
   /* Les capsules des groupes (palette « 18e » de l'app). */
   --rouge-bg: #ffe1dd;  --rouge: #cb180e;
   --bleu-bg: #dbe7ff;   --bleu: #1d5fd6;
@@ -40,6 +43,7 @@
   --orange-bg: #ffe6c7; --orange: #af4901;
   --jaune-bg: #fff0b8;  --jaune: #946200;
   --vert-bg: #dcf5e3;   --vert: #0b7b39;
+  --violet-bg: #ebe4fb; --violet: #5b3fb0;   /* « Planifiée » dans l'app */
   --gris-bg: #dde1e7;   --gris: #4b5260;
 
   --large: 1180px;
@@ -74,11 +78,11 @@ p { margin: 0; }
        min-height: 48px; padding: 0 22px; border-radius: 999px;
        font: inherit; font-size: 16px; font-weight: 600; text-decoration: none;
        white-space: nowrap; cursor: pointer; border: 0; }
-.btn--plein { background: var(--tx); color: #fff; }
-.btn--doux  { background: var(--sf); color: var(--tx); box-shadow: var(--sh); }
+.btn--plein { background: var(--acc); color: #fff; }
+.btn--doux  { background: var(--sf); color: var(--acc); box-shadow: var(--sh); }
 .btn--bloc  { width: 100%; }
 @media (hover: hover) {
-  .btn--plein:hover { background: #2c2c31; }
+  .btn--plein:hover { background: var(--acc-h); }
   .btn--doux:hover  { background: #fafafb; }
 }
 .btn:focus-visible, a:focus-visible { outline: 2px solid var(--bleu); outline-offset: 3px; }
@@ -92,6 +96,7 @@ p { margin: 0; }
 .cap--bleu   { background: var(--bleu-bg);   color: var(--bleu); }
 .cap--ciel   { background: var(--ciel-bg);   color: var(--ciel); }
 .cap--marine { background: var(--marine-bg); color: var(--marine); }
+.cap--violet { background: var(--violet-bg); color: var(--violet); }
 .cap--orange { background: var(--orange-bg); color: var(--orange); }
 .cap--jaune  { background: var(--jaune-bg);  color: var(--jaune); }
 .cap--vert   { background: var(--vert-bg);   color: var(--vert); }
@@ -110,7 +115,7 @@ p { margin: 0; }
 .doc { border-radius: 10px; overflow: hidden; background: #fff; box-shadow: var(--sh-l); border: 1px solid var(--bd); }
 
 /* ---------- En-tête ---------- */
-.entete { position: sticky; top: 0; z-index: 20; background: rgba(242, 243, 246, .84);
+.entete { position: sticky; top: 0; z-index: 20; background: rgba(255, 255, 255, .86);
           backdrop-filter: saturate(1.4) blur(14px); -webkit-backdrop-filter: saturate(1.4) blur(14px); }
 .entete__in { display: flex; align-items: center; justify-content: space-between; gap: 12px; height: 64px; }
 .logo { display: inline-flex; align-items: center; gap: 9px; text-decoration: none; color: var(--tx); }
@@ -213,11 +218,11 @@ p { margin: 0; }
 @media (max-width: 860px) { .tarif { grid-template-columns: minmax(0, 1fr); } .tarif .feuille { padding: 24px; } }
 
 /* ---------- Dernier appel ---------- */
-.fin { margin-top: 104px; padding: 76px var(--gouttiere); text-align: center; background: var(--tx); color: #fff; }
+.fin { margin-top: 104px; padding: 76px var(--gouttiere); text-align: center; background: var(--acc); color: #fff; }
 .fin h2 { font-size: clamp(28px, 4.2vw, 46px); letter-spacing: -.035em; line-height: 1.08; margin: 0 auto 12px; max-width: 18ch; }
-.fin p { color: #b9bfcc; font-size: 18px; margin: 0 auto 26px; max-width: 34em; }
-.fin .btn { background: #fff; color: var(--tx); }
-.fin__lien { display: inline-block; margin-top: 18px; color: #b9bfcc; font-size: 15px; }
+.fin p { color: #dbe5ff; font-size: 18px; margin: 0 auto 26px; max-width: 34em; }
+.fin .btn { background: #fff; color: var(--acc); }
+.fin__lien { display: inline-block; margin-top: 18px; color: #dbe5ff; font-size: 15px; }
 
 /* ---------- Découvrir l'application (visite) ---------- */
 .visite-tete { padding-top: 48px; }
@@ -328,3 +333,26 @@ main:not(.main--fin) + .pied { margin-top: 96px; }
   .visio { animation: visio-entre .16s ease-out; }
   @keyframes visio-entre { from { opacity: 0; } to { opacity: 1; } }
 }
+
+/* ---------- Au téléphone, l'écran du téléphone (28/11/2026) ---------- */
+.seul-tel { display: none; }
+@media (max-width: 720px) {
+  .seul-bureau { display: none; }
+  .seul-tel { display: block; width: 62%; max-width: 260px; margin: 8px auto 0; }
+}
+
+/* ---------- Le Cerfa 15497, mis en avant (28/11/2026) ---------- */
+.cerfa { display: grid; grid-template-columns: 7fr 5fr; gap: 48px; align-items: center;
+         background: var(--sf); border-radius: var(--r-l); padding: 40px; box-shadow: var(--sh); }
+.cerfa h2 { margin: 14px 0; }
+.cerfa .liste { margin-top: 20px; }
+.cerfa__docs .doc { transform: rotate(1.5deg); }
+@media (max-width: 860px) {
+  .cerfa { grid-template-columns: minmax(0, 1fr); padding: 24px; gap: 24px; }
+  .cerfa__docs { max-width: 360px; margin: 0 auto; }
+}
+
+/* ---------- D'où vient Pelse ---------- */
+.origine { max-width: 46em; }
+.origine h2 { margin: 14px 0; }
+.origine p { color: var(--t2); font-size: 18px; line-height: 1.6; }
