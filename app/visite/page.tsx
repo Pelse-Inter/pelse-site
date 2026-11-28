@@ -29,20 +29,18 @@ export const metadata: Metadata = {
 type Planche = { nom: Nom; titre: string; texte: string; alt: string };
 
 const BUREAU: Planche[] = [
-  { nom: "bureau-accueil", titre: "L’accueil", alt: "L’accueil : la semaine de l’équipe",
-    texte: "La semaine de l’équipe : un technicien par ligne, un jour par colonne. Dessous, ce qui est à traiter, planifié, en cours, à facturer." },
+  { nom: "bureau-accueil", titre: "L’accueil", alt: "L’accueil : aujourd’hui, demain, cette semaine, plus tard",
+    texte: "Aujourd’hui, demain, cette semaine, plus tard : ce qui est prévu pour l’équipe, d’un coup d’œil. Une pastille par personne pour ne voir que la sienne." },
   { nom: "bureau-planning", titre: "Le planning", alt: "Le planning de la semaine",
     texte: "Chaque intervention à son heure, une couleur par technicien ; les devis et les SAV y ont leur bloc. On déplace d’un glisser ; les congés et les réunions comptent." },
   { nom: "bureau-interventions", titre: "Les interventions", alt: "La liste des interventions",
-    texte: "Groupées par date : aujourd’hui, en retard, demain, cette semaine, à planifier. Le client, l’adresse, le numéro, sur chaque ligne." },
+    texte: "À faire, en cours, terminées. Rangées par date, la plus ancienne en haut : un retard se voit de lui-même. Le client, l’adresse, le numéro, sur chaque ligne." },
   { nom: "bureau-fiche", titre: "Une intervention", alt: "La fiche d’une intervention",
     texte: "Tout sur une page : le client, le travail à faire, le temps passé, le matériel, les photos, le rapport." },
   { nom: "bureau-devis", titre: "Les devis", alt: "La liste des devis",
     texte: "Du rendez-vous à l’acceptation, chaque devis a son étape, son responsable et son échéance. Ce qui traîne passe au rouge." },
   { nom: "bureau-sav", titre: "Le SAV", alt: "La liste des SAV",
     texte: "Vérification, attente fournisseur, remplacement : chaque retour client suivi jusqu’au bout." },
-  { nom: "bureau-materiel", titre: "Le matériel", alt: "Le matériel à commander",
-    texte: "À commander, commandé, reçu. La commande se prépare par fournisseur, en un geste." },
   { nom: "bureau-immeuble", titre: "Les immeubles", alt: "La fiche d’un immeuble",
     texte: "Le digicode, l’étage, le stationnement, le gardien : ce qu’on cherche en arrivant, au même endroit." },
   { nom: "bureau-clients", titre: "Les clients", alt: "La liste des clients",
@@ -53,7 +51,7 @@ const BUREAU: Planche[] = [
 
 const TELEPHONE: Planche[] = [
   { nom: "tel-accueil", titre: "Le dirigeant", alt: "L’accueil au téléphone",
-    texte: "La journée de chaque technicien, jour par jour, et ce qui est à traiter." },
+    texte: "La journée de l’équipe, heure par heure, avec l’appel et l’itinéraire à un geste. Puis les jours qui suivent." },
   { nom: "tel-tech-liste", titre: "Le technicien", alt: "Les interventions du technicien",
     texte: "Ses interventions seulement, avec l’itinéraire et l’appel à un geste. Son téléphone le prévient quand on lui en donne une, ou qu’on la déplace." },
   { nom: "tel-tech-acces", titre: "Sur place", alt: "La fiche avec les codes d’accès",
@@ -129,12 +127,12 @@ export default function Visite() {
 
       <section id="themes" className="in vue">
         <span className="cap cap--gris">Les thèmes</span>
-        <h2>Clair, beige ou sombre</h2>
-        <p className="vue__intro">Chacun choisit le sien, et la couleur des boutons.</p>
+        <h2>Clair ou sombre</h2>
+        <p className="vue__intro">Comme le téléphone, ou au choix de chacun.</p>
         <div className="planches">
           <figure className="planche" data-reveal>
-            <Ecran nom="theme-beige" alt="L’accueil en thème beige" tailles="(max-width: 860px) 100vw, 570px" />
-            <figcaption><b>Beige.</b> Plus doux pour les longues journées au bureau.</figcaption>
+            <Ecran nom="bureau-accueil" alt="L’accueil en clair" tailles="(max-width: 860px) 100vw, 570px" />
+            <figcaption><b>Clair.</b> Le blanc, pour la journée.</figcaption>
           </figure>
           <figure className="planche" data-reveal>
             <Ecran nom="theme-sombre" alt="L’accueil en thème sombre" tailles="(max-width: 860px) 100vw, 570px" />

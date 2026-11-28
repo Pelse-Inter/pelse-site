@@ -137,11 +137,18 @@ p { margin: 0; }
 .accroche__mention { margin-top: 14px; font-size: 14px; color: var(--t3); }
 .accroche__mention span { white-space: nowrap; }
 .vitrine { position: relative; margin: 48px auto 0; max-width: 1120px; }
-.vitrine .tel { position: absolute; right: -12px; bottom: -44px; width: 230px; }
+/* LE TÉLÉPHONE NE REMONTE JAMAIS SUR LE TEXTE (28/11/2026, capture du
+   dirigeant : il couvrait « jusqu'à 20 utilisateurs » au téléphone). Une
+   capture d'ordinateur fait ~0,6 fois sa largeur en hauteur, un téléphone
+   ~2,2 fois la sienne : ancré par le BAS, il dépassait vers le haut dès que
+   l'écran rétrécit. Sur tablette, sa largeur suit celle de la vitrine ; au
+   téléphone, il s'ancre par le HAUT et déborde vers le bas, dans une marge
+   prévue pour lui. */
+.vitrine .tel { position: absolute; right: -12px; bottom: -44px; width: min(230px, 26%); }
 @media (max-width: 720px) {
   .accroche { padding-top: 36px; }
-  .vitrine { margin-top: 32px; margin-right: 22px; }
-  .vitrine .tel { width: 40%; right: -22px; bottom: -28px; }
+  .vitrine { margin-top: 32px; margin-right: 22px; margin-bottom: 26vw; }
+  .vitrine .tel { width: 36%; right: -22px; top: 12%; bottom: auto; }
 }
 
 /* ---------- Sections ---------- */
@@ -155,7 +162,9 @@ p { margin: 0; }
 .feuille { background: var(--sf); border-radius: var(--r); padding: 24px; box-shadow: var(--sh); }
 .feuille h3 { font-size: 18px; line-height: 1.3; margin: 14px 0 8px; letter-spacing: -.01em; }
 .feuille p { color: var(--t2); line-height: 1.55; font-size: 15.5px; }
-@media (max-width: 860px) { .feuilles { grid-template-columns: 1fr; } }
+/* minmax(0, 1fr) : une colonne « 1fr » ne descend pas sous son mot le plus
+   long — à 320 px, la carte dépassait de l'écran (28/11/2026). */
+@media (max-width: 860px) { .feuilles { grid-template-columns: minmax(0, 1fr); } .feuille { overflow-wrap: break-word; } }
 
 /* ---------- Le parcours d'une intervention (cinq étapes) ---------- */
 .rail { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-top: 28px; }
@@ -201,7 +210,7 @@ p { margin: 0; }
 .liste { list-style: none; padding: 0; margin: 14px 0 0; }
 .liste li { padding: 11px 0; border-top: 1px solid var(--bd); font-size: 15.5px; }
 .liste li::before { content: "✓"; color: var(--vert); font-weight: 700; margin-right: 10px; }
-@media (max-width: 860px) { .tarif { grid-template-columns: 1fr; } .tarif .feuille { padding: 24px; } }
+@media (max-width: 860px) { .tarif { grid-template-columns: minmax(0, 1fr); } .tarif .feuille { padding: 24px; } }
 
 /* ---------- Dernier appel ---------- */
 .fin { margin-top: 104px; padding: 76px var(--gouttiere); text-align: center; background: var(--tx); color: #fff; }
