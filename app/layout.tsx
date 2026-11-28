@@ -12,8 +12,8 @@ export const metadata: Metadata = {
   title: "Pelse — Gestion d’interventions pour l’électricité et la climatisation",
   description:
     "Du dépannage à la facture, sans rien oublier. Pelse organise les interventions, "
-    + "le planning et le terrain des petites entreprises d’électricité et de climatisation. "
-    + "7 jours d’essai gratuit, sans carte bancaire.",
+    + "le planning et le travail sur le terrain des petites entreprises d’électricité et de climatisation. "
+    + "Essai gratuit de 7 jours, sans carte bancaire.",
   applicationName: "Pelse",
   authors: [{ name: "Pelse" }],
   alternates: { canonical: "/" },
@@ -24,11 +24,11 @@ export const metadata: Metadata = {
     siteName: "Pelse",
     title: "Pelse — Du dépannage à la facture, sans rien oublier.",
     description:
-      "La gestion d’interventions des petites entreprises d’électricité et de climatisation. "
-      + "7 jours d’essai gratuit, sans carte bancaire.",
+      "Le logiciel de gestion d’interventions des petites entreprises d’électricité et de climatisation. "
+      + "Essai gratuit de 7 jours, sans carte bancaire.",
     images: [{
       url: "/og.png", width: 1200, height: 630,
-      alt: "L’accueil de Pelse : la semaine de l’équipe, un technicien par ligne, un jour par colonne.",
+      alt: "L’accueil de Pelse : aujourd’hui, demain, cette semaine, plus tard.",
     }],
   },
   twitter: {
