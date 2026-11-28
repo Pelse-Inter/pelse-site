@@ -4,11 +4,11 @@ import { INSCRIPTION } from "@/components/liens";
 
 export const metadata: Metadata = {
   title: "Découvrir l’application — Pelse",
-  description: "Le tour de Pelse, écran par écran : l’accueil, le planning, les interventions, les devis, le technicien sur son téléphone, les rapports et le Cerfa.",
+  description: "Le tour de Pelse, écran par écran : l’accueil, le planning, les interventions, les devis, le téléphone du technicien, les rapports et le Cerfa.",
   alternates: { canonical: "/visite/" },
   openGraph: {
     title: "Découvrir Pelse, écran par écran",
-    description: "L’application de gestion d’interventions des petites entreprises d’électricité et de climatisation.",
+    description: "Le logiciel de gestion d’interventions des petites entreprises d’électricité et de climatisation.",
     url: "/visite/",
   },
   robots: { index: true, follow: true },
@@ -30,34 +30,34 @@ type Planche = { nom: Nom; titre: string; texte: string; alt: string };
 
 const BUREAU: Planche[] = [
   { nom: "bureau-accueil", titre: "L’accueil", alt: "L’accueil : aujourd’hui, demain, cette semaine, plus tard",
-    texte: "Aujourd’hui, demain, cette semaine, plus tard : ce qui est prévu pour l’équipe, d’un coup d’œil. Une pastille par personne pour ne voir que la sienne." },
+    texte: "Aujourd’hui, demain, cette semaine, plus tard : vous voyez d’un coup d’œil ce qui est prévu pour l’équipe. Une pastille par personne permet de n’afficher que ses interventions." },
   { nom: "bureau-planning", titre: "Le planning", alt: "Le planning de la semaine",
-    texte: "Chaque intervention à son heure, une couleur par technicien ; les devis et les SAV y ont leur bloc. On déplace d’un glisser ; les congés et les réunions comptent." },
+    texte: "Chaque intervention est à son heure, avec une couleur par technicien. Les devis et les SAV y ont aussi leur bloc, comme les congés et les réunions. Une intervention se déplace en la faisant glisser." },
   { nom: "bureau-interventions", titre: "Les interventions", alt: "La liste des interventions",
-    texte: "À faire, en cours, terminées. Rangées par date, la plus ancienne en haut : un retard se voit de lui-même. Le client, l’adresse, le numéro, sur chaque ligne." },
+    texte: "Trois onglets : à faire, en cours, terminées. Les interventions sont rangées par date, la plus ancienne en haut, pour qu’un retard se voie tout de suite. Chaque ligne indique le client, l’adresse et le numéro." },
   { nom: "bureau-fiche", titre: "Une intervention", alt: "La fiche d’une intervention",
-    texte: "Tout sur une page : le client, le travail à faire, le temps passé, le matériel, les photos, le rapport." },
+    texte: "Tout tient sur une page : le client, le travail à faire, le temps passé, le matériel, les photos et le rapport." },
   { nom: "bureau-devis", titre: "Les devis", alt: "La liste des devis",
-    texte: "Du rendez-vous à l’acceptation, chaque devis a son étape, son responsable et son échéance. Ce qui traîne passe au rouge." },
+    texte: "Du rendez-vous à l’acceptation, chaque devis a son étape, son responsable et son échéance. Trois onglets les séparent : en cours, acceptés, refusés. Un devis qui attend trop longtemps passe au rouge." },
   { nom: "bureau-sav", titre: "Le SAV", alt: "La liste des SAV",
-    texte: "Vérification, attente fournisseur, remplacement : chaque retour client suivi jusqu’au bout." },
+    texte: "Vérification, attente du fournisseur, remplacement : chaque retour d’un client est suivi jusqu’au bout." },
   { nom: "bureau-immeuble", titre: "Les immeubles", alt: "La fiche d’un immeuble",
-    texte: "Le digicode, l’étage, le stationnement, le gardien : ce qu’on cherche en arrivant, au même endroit." },
+    texte: "Le digicode, l’étage, le stationnement, le gardien : tout ce que l’on cherche en arrivant est au même endroit." },
   { nom: "bureau-clients", titre: "Les clients", alt: "La liste des clients",
-    texte: "Le répertoire, avec ce qui est en cours et à facturer chez chacun. Il s’importe depuis Excel." },
+    texte: "Le répertoire indique, pour chaque client, ce qui est en cours et ce qui reste à facturer. Il s’importe depuis Excel." },
   { nom: "bureau-cerfa", titre: "Le Cerfa 15497", alt: "Une fiche Cerfa 15497",
-    texte: "Pour la climatisation : la fiche se remplit depuis l’intervention, sur le formulaire officiel, et se signe." },
+    texte: "Pour la climatisation : la fiche se remplit à partir de l’intervention, sur le formulaire officiel, puis se signe." },
 ];
 
 const TELEPHONE: Planche[] = [
   { nom: "tel-accueil", titre: "Le dirigeant", alt: "L’accueil au téléphone",
-    texte: "La journée de l’équipe, heure par heure, avec l’appel et l’itinéraire à un geste. Puis les jours qui suivent." },
+    texte: "La journée de l’équipe, heure par heure. Un geste suffit pour appeler le client ou lancer l’itinéraire. Les jours suivants sont affichés en dessous." },
   { nom: "tel-tech-liste", titre: "Le technicien", alt: "Les interventions du technicien",
-    texte: "Ses interventions seulement, avec l’itinéraire et l’appel à un geste. Son téléphone le prévient quand on lui en donne une, ou qu’on la déplace." },
+    texte: "Il ne voit que ses interventions, et peut appeler le client ou lancer l’itinéraire en un geste. Son téléphone le prévient quand une intervention lui est confiée ou déplacée." },
   { nom: "tel-tech-acces", titre: "Sur place", alt: "La fiche avec les codes d’accès",
-    texte: "Le digicode et le gardien, sans appeler le bureau." },
+    texte: "Il a le digicode et le numéro du gardien, sans appeler le bureau." },
   { nom: "tel-tech-encours", titre: "Le travail fait", alt: "Une intervention en cours",
-    texte: "Travail, matériel, photos, signature — même sans réseau." },
+    texte: "Il note le travail et le matériel, prend des photos et fait signer le client, même sans réseau." },
 ];
 
 export default function Visite() {
@@ -67,8 +67,8 @@ export default function Visite() {
         <span className="cap cap--bleu">La visite</span>
         <h1>Pelse, écran par écran.</h1>
         <p>
-          Ce que voient le bureau, le dirigeant et le technicien, tel quel. Les données sont celles d’une entreprise
-          de démonstration, inventée. Touchez une capture pour la voir en grand.
+          Voici ce que voient le bureau, le dirigeant et le technicien, sans retouche. Les données sont celles d’une
+          entreprise de démonstration inventée. Touchez une capture pour l’agrandir.
         </p>
         <nav className="sommaire" aria-label="Aller à">
           <a className="cap cap--marine" href="#bureau">Au bureau</a>
@@ -81,7 +81,7 @@ export default function Visite() {
       <section id="bureau" className="in vue">
         <span className="cap cap--marine">Au bureau</span>
         <h2>Sur l’ordinateur</h2>
-        <p className="vue__intro">Le dirigeant, la secrétaire et le chef d’équipe voient toute l’activité, et d’abord ce qui attend un geste.</p>
+        <p className="vue__intro">Le dirigeant, la secrétaire et le chef d’équipe voient toute l’activité, à commencer par ce qui demande une action.</p>
         <div className="planches">
           {BUREAU.map((p, i) => (
             <figure key={p.nom} className="planche" data-reveal>
@@ -94,10 +94,10 @@ export default function Visite() {
 
       <section id="telephone" className="in vue">
         <span className="cap cap--ciel">Au téléphone</span>
-        <h2>Dans la poche</h2>
+        <h2>Sur le téléphone</h2>
         <p className="vue__intro">
-          Le même compte, sur téléphone. Le technicien ne voit que ses interventions — ni prix, ni devis, ni le travail des
-          autres. Pelse s’installe sur l’écran d’accueil comme une application.
+          C’est le même compte, sur le téléphone. Le technicien ne voit que ses interventions : ni les prix, ni les
+          devis, ni le travail des autres. Pelse s’installe sur l’écran d’accueil, comme une application.
         </p>
         <div className="planches planches--tel">
           {TELEPHONE.map((p) => (
@@ -112,15 +112,15 @@ export default function Visite() {
       <section id="documents" className="in vue">
         <span className="cap cap--vert">Les documents</span>
         <h2>Ce que reçoit le client</h2>
-        <p className="vue__intro">Produits par l’application à la fin de l’intervention, sans rien recopier.</p>
+        <p className="vue__intro">L’application les produit à la fin de l’intervention, sans que vous ayez à recopier quoi que ce soit.</p>
         <div className="planches planches--doc">
           <figure className="planche" data-reveal>
             <Document nom="doc-rapport" alt="Un rapport d’intervention en PDF" />
-            <figcaption><b>Le rapport d’intervention.</b> Signé sur place, en PDF, à votre logo.</figcaption>
+            <figcaption><b>Le rapport d’intervention.</b> Il est signé sur place et envoyé en PDF, à votre logo.</figcaption>
           </figure>
           <figure className="planche" data-reveal>
             <Document nom="doc-cerfa" alt="Le Cerfa 15497 rempli" />
-            <figcaption><b>Le Cerfa 15497.</b> Le formulaire officiel, rempli.</figcaption>
+            <figcaption><b>Le Cerfa 15497.</b> Le formulaire officiel, déjà rempli.</figcaption>
           </figure>
         </div>
       </section>
@@ -128,22 +128,22 @@ export default function Visite() {
       <section id="themes" className="in vue">
         <span className="cap cap--gris">Les thèmes</span>
         <h2>Clair ou sombre</h2>
-        <p className="vue__intro">Comme le téléphone, ou au choix de chacun.</p>
+        <p className="vue__intro">L’application suit le réglage du téléphone, ou chacun choisit son thème.</p>
         <div className="planches">
           <figure className="planche" data-reveal>
             <Ecran nom="bureau-accueil" alt="L’accueil en clair" tailles="(max-width: 860px) 100vw, 570px" />
-            <figcaption><b>Clair.</b> Le blanc, pour la journée.</figcaption>
+            <figcaption><b>Clair.</b> Un fond blanc, pour la journée.</figcaption>
           </figure>
           <figure className="planche" data-reveal>
             <Ecran nom="theme-sombre" alt="L’accueil en thème sombre" tailles="(max-width: 860px) 100vw, 570px" />
-            <figcaption><b>Sombre.</b> Pour le soir, ou par goût.</figcaption>
+            <figcaption><b>Sombre.</b> Pour le soir, ou si vous le préférez.</figcaption>
           </figure>
         </div>
       </section>
 
       <section className="fin">
-        <h2>Le plus simple, c’est d’essayer.</h2>
-        <p>Sept jours, sans carte bancaire, avec vos vraies interventions.</p>
+        <h2>Le plus simple est d’essayer.</h2>
+        <p>Sept jours d’essai, sans carte bancaire, avec vos vraies interventions.</p>
         <a className="btn" href={INSCRIPTION}>Essayer 7 jours gratuitement</a>
       </section>
     </main>
