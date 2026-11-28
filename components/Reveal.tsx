@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
+import { usePathname } from "next/navigation";
 
 // ============================================================
 // L'apparition au défilement de la maquette (`data-reveal`), en léger.
@@ -18,9 +19,15 @@ import { useEffect } from "react";
 // réglage pendant la visite, la page suit sans avoir à être rechargée.
 // ============================================================
 export default function Reveal() {
+  // ⚠ À CHAQUE PAGE, PAS SEULEMENT LA PREMIÈRE (28/11/2026). Posé dans le
+  // cadre commun, ce composant survit aux changements de page : arrivé sur
+  // « La visite » par le lien « Découvrir », ses blocs n'étaient jamais
+  // observés et restaient invisibles — capture du dirigeant, la page vide
+  // sous « Sur l'ordinateur ». Le chemin relance le repérage.
+  const chemin = usePathname();
   useEffect(() => {
     const html = document.documentElement;
-    const cibles = Array.from(document.querySelectorAll<HTMLElement>("[data-reveal]"));
+    const cibles = Array.from(document.querySelectorAll<HTMLElement>("[data-reveal]:not(.vu)"));
     if (!cibles.length) return;
 
     html.classList.add("js");
@@ -45,7 +52,7 @@ export default function Reveal() {
     );
     cibles.forEach((el) => obs.observe(el));
     return () => obs.disconnect();
-  }, []);
+  }, [chemin]);
 
   return null;
 }
