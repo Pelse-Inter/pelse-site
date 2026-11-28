@@ -34,7 +34,7 @@ export default function Accueil() {
         <p className="accroche__mention"><span>Sans engagement</span> · <span>sans carte bancaire</span> · <span>jusqu’à 20 utilisateurs</span></p>
         <div className="vitrine" data-reveal>
           <Ecran nom="bureau-accueil" prioritaire tailles="(max-width: 1180px) 100vw, 1120px"
-                 alt="L’accueil de Pelse sur ordinateur : la semaine de l’équipe, un technicien par ligne, un jour par colonne" />
+                 alt="L’accueil de Pelse sur ordinateur : aujourd’hui, demain, cette semaine, plus tard" />
           <Telephone nom="tel-accueil" alt="L’accueil de Pelse au téléphone : la journée de l’équipe, jour par jour" />
         </div>
       </section>
@@ -82,10 +82,10 @@ export default function Accueil() {
           <div className="etape__txt">
             <span className="cap cap--orange">À traiter</span><span className="etape__num">1 / 5</span>
             <h3>Le dépannage ne reste plus sur un coin de bureau</h3>
-            <p>Un appel, une intervention. Tant qu’elle n’a pas de date, elle reste en tête de l’accueil — avec les devis à faire et les SAV à rappeler.</p>
-            <p>Les listes se rangent par date : aujourd’hui, en retard, demain, cette semaine, à planifier.</p>
+            <p>Un appel, une intervention. Tant qu’elle n’a pas de date, elle est « à planifier » — et passe au rouge si elle traîne.</p>
+            <p>La liste se range par date, la plus ancienne en haut : un retard se voit de lui-même.</p>
           </div>
-          <Ecran nom="bureau-interventions" alt="La liste des interventions, groupée par date" />
+          <Ecran nom="bureau-interventions" alt="La liste des interventions, rangée par date" />
         </div>
 
         <div className="etape etape--inv" data-reveal>
