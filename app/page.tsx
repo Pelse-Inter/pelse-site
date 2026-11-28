@@ -72,7 +72,7 @@ export default function Accueil() {
         </p>
         <div className="rail" aria-hidden="true">
           <span className="cap cap--orange">À traiter</span><span className="fl" />
-          <span className="cap cap--marine">Planifié</span><span className="fl" />
+          <span className="cap cap--violet">Planifié</span><span className="fl" />
           <span className="cap cap--ciel">En cours</span><span className="fl" />
           <span className="cap cap--vert">Terminée ✓</span><span className="fl" />
           <span className="cap cap--gris">À facturer</span>
@@ -85,17 +85,19 @@ export default function Accueil() {
             <p>Un appel, une intervention. Tant qu’elle n’a pas de date, elle est « à planifier » — et passe au rouge si elle traîne.</p>
             <p>La liste se range par date, la plus ancienne en haut : un retard se voit de lui-même.</p>
           </div>
-          <Ecran nom="bureau-interventions" alt="La liste des interventions, rangée par date" />
+          <Ecran nom="bureau-interventions" alt="La liste des interventions, rangée par date" seulBureau />
+          <Telephone nom="tel-interventions" alt="La liste des interventions au téléphone, le client en titre" seulTelephone />
         </div>
 
         <div className="etape etape--inv" data-reveal>
           <div className="etape__txt">
-            <span className="cap cap--marine">Planifié</span><span className="etape__num">2 / 5</span>
+            <span className="cap cap--violet">Planifié</span><span className="etape__num">2 / 5</span>
             <h3>Qui fait quoi cette semaine, et où il reste de la place</h3>
             <p>Le planning pose chaque intervention à son heure, une couleur par technicien. Les congés et les réunions y comptent, les chantiers s’étalent sur leurs jours.</p>
             <p>Votre agenda habituel s’y abonne, en lecture seule.</p>
           </div>
-          <Ecran nom="bureau-planning" alt="Le planning de la semaine, une couleur par technicien" />
+          <Ecran nom="bureau-planning" alt="Le planning de la semaine, une couleur par technicien" seulBureau />
+          <Telephone nom="tel-planning" alt="Le planning du jour au téléphone, heure par heure" seulTelephone />
         </div>
 
         <div className="etape" data-reveal>
@@ -114,8 +116,8 @@ export default function Accueil() {
         <div className="etape etape--inv" data-reveal>
           <div className="etape__txt">
             <span className="cap cap--vert">Terminée ✓</span><span className="etape__num">4 / 5</span>
-            <h3>Le rapport part tout seul. Le Cerfa aussi.</h3>
-            <p>Le rapport d’intervention signé, en PDF, envoyé au client. En climatisation, le Cerfa 15497 se remplit à partir de l’intervention, sur le formulaire officiel.</p>
+            <h3>Le rapport part en un geste. Le Cerfa aussi.</h3>
+            <p>Signé sur place, le rapport d’intervention devient un PDF à votre logo, envoyé au client d’un geste. En climatisation, le Cerfa 15497 se remplit à partir de l’intervention — <a href="#cerfa">voir plus bas</a>.</p>
           </div>
           <div className="etape__docs">
             <Document nom="doc-rapport" alt="Un rapport d’intervention en PDF" />
@@ -127,10 +129,48 @@ export default function Accueil() {
           <div className="etape__txt">
             <span className="cap cap--gris">À facturer</span><span className="etape__num">5 / 5</span>
             <h3>Rien n’arrive à la facture en retard</h3>
-            <p>Ce qui est terminé attend d’être facturé, compté sur l’accueil. Les devis ont leur responsable et leur échéance ; celui qui traîne passe au rouge.</p>
-            <p>Le matériel a sa liste : à commander, commandé, reçu.</p>
+            <p>Une intervention terminée reste « à facturer » jusqu’à ce que la facture soit faite : rien ne se perd entre le chantier et le bureau. Les devis ont leur responsable et leur échéance ; celui qui traîne passe au rouge.</p>
+            <p>La pièce qui manque se note sur la fiche, puis se suit : à acheter, achetée, posée.</p>
           </div>
-          <Ecran nom="bureau-devis" alt="Les devis groupés par étape, avec leurs échéances" />
+          <Ecran nom="bureau-devis" alt="Les devis rangés par date, chacun avec son étape" seulBureau />
+          <Telephone nom="tel-devis" alt="Les devis au téléphone, le client en titre" seulTelephone />
+        </div>
+      </section>
+
+      {/* ---------- Le Cerfa 15497 (28/11/2026 : « j'aurais peut-être mis le
+          Cerfa plus en avant ») ---------- */}
+      <section id="cerfa" className="in section" data-reveal>
+        <div className="cerfa">
+          <div className="cerfa__txt">
+            <span className="cap cap--ciel">Climatisation</span>
+            <h2>Le Cerfa 15497, sans le recopier.</h2>
+            <p className="section__intro">
+              Chaque intervention sur une installation frigorifique demande sa fiche d’intervention. Pelse la remplit
+              pour vous, sur le formulaire officiel.
+            </p>
+            <ul className="liste">
+              <li>Votre bloc « Opérateur » — raison sociale, SIRET, attestation de capacité, détecteur — renseigné une seule fois.</li>
+              <li>Le client, l’équipement et l’intervention repris de la fiche : rien à ressaisir.</li>
+              <li>Le PDF officiel, prêt à signer, envoyé au client d’un geste.</li>
+              <li>Chaque Cerfa classé et retrouvé en un instant, conservé cinq ans.</li>
+            </ul>
+          </div>
+          <div className="cerfa__docs">
+            <Document nom="doc-cerfa" alt="Le Cerfa 15497 rempli par Pelse, sur le formulaire officiel" />
+          </div>
+        </div>
+      </section>
+
+      {/* ---------- D'où vient Pelse ---------- */}
+      <section className="in section" data-reveal>
+        <div className="origine">
+          <span className="cap cap--bleu">Fait sur le terrain</span>
+          <h2>Pensé dans une entreprise d’électricité. Utilisé tous les jours.</h2>
+          <p>
+            Pelse est né dans une entreprise d’électricité et de climatisation de la Drôme. Chaque écran a d’abord servi
+            chez nous — aux dépannages du matin, sur les chantiers, au bureau le soir — avant d’arriver chez vous.
+            Quand quelque chose gêne, on le corrige : c’est notre outil aussi.
+          </p>
         </div>
       </section>
 
@@ -161,7 +201,7 @@ export default function Accueil() {
               <li>Interventions, planning et semaine de l’équipe</li>
               <li>Application technicien, même hors connexion</li>
               <li>Clients, immeubles et codes d’accès</li>
-              <li>Devis, SAV et matériel</li>
+              <li>Devis, SAV, et la pièce à acheter sur chaque fiche</li>
               <li>Rapports PDF signés et Cerfa 15497</li>
               <li>Import de vos clients depuis Excel</li>
             </ul>

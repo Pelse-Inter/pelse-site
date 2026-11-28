@@ -54,15 +54,24 @@ export function Capture({
 }
 
 /** Un écran d'ordinateur. */
-export function Ecran({ nom, alt, prioritaire = false, tailles = "(max-width: 900px) 100vw, 700px" }: {
-  nom: Nom; alt: string; prioritaire?: boolean; tailles?: string;
+// AU TÉLÉPHONE, L'ÉCRAN DU TÉLÉPHONE (28/11/2026). Une capture d'ordinateur
+// réduite à la largeur d'un téléphone devient illisible : une étape peut
+// porter les deux, `seulBureau` sur l'une, `seulTelephone` sur l'autre. La
+// cachée n'est pas téléchargée (chargement différé d'une image non affichée).
+const quand = (seulBureau?: boolean, seulTelephone?: boolean) =>
+  seulBureau ? " seul-bureau" : seulTelephone ? " seul-tel" : "";
+
+export function Ecran({ nom, alt, prioritaire = false, tailles = "(max-width: 900px) 100vw, 700px", seulBureau, seulTelephone }: {
+  nom: Nom; alt: string; prioritaire?: boolean; tailles?: string; seulBureau?: boolean; seulTelephone?: boolean;
 }) {
-  return <div className="ecran"><Capture nom={nom} alt={alt} prioritaire={prioritaire} tailles={tailles} /></div>;
+  return <div className={"ecran" + quand(seulBureau, seulTelephone)}><Capture nom={nom} alt={alt} prioritaire={prioritaire} tailles={tailles} /></div>;
 }
 
 /** Un téléphone : cadre sombre, angles très arrondis. */
-export function Telephone({ nom, alt, prioritaire = false }: { nom: Nom; alt: string; prioritaire?: boolean }) {
-  return <div className="tel"><Capture nom={nom} alt={alt} prioritaire={prioritaire} tailles="260px" /></div>;
+export function Telephone({ nom, alt, prioritaire = false, seulBureau, seulTelephone }: {
+  nom: Nom; alt: string; prioritaire?: boolean; seulBureau?: boolean; seulTelephone?: boolean;
+}) {
+  return <div className={"tel" + quand(seulBureau, seulTelephone)}><Capture nom={nom} alt={alt} prioritaire={prioritaire} tailles="260px" /></div>;
 }
 
 /** Un document PDF produit par l'application (le haut de la feuille). */
