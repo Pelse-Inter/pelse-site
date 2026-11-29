@@ -58,6 +58,8 @@ const TELEPHONE: Planche[] = [
     texte: "Il a le digicode et le numéro du gardien, sans appeler le bureau." },
   { nom: "tel-tech-encours", titre: "Le travail fait", alt: "Une intervention en cours",
     texte: "Il note le travail et le matériel, prend des photos et fait signer le client, même sans réseau." },
+  { nom: "tel-cerfa", titre: "Le Cerfa", alt: "L’assistant Cerfa 15497 au téléphone",
+    texte: "En climatisation, la fiche se remplit en cinq étapes. Le fluide et la charge suffisent : l’équivalent CO₂ et la fréquence du contrôle s’affichent tout seuls." },
 ];
 
 export default function Visite() {

@@ -44,7 +44,7 @@ const THEMES: { titre: string; questions: QR[] }[] = [
       { q: "Et mes devis ?",
         r: <>Pelse assure le suivi commercial de vos devis : rendez-vous à prendre, devis à faire, envoyé, à relancer, accepté ou refusé. Il ne calcule aucun montant : le chiffrage reste dans votre logiciel de devis.</> },
       { q: "Je fais de la climatisation : le Cerfa 15497 est-il inclus ?",
-        r: <>Oui. Si votre entreprise fait de la climatisation, le Cerfa 15497 se remplit à partir de l’intervention, sur le formulaire officiel, et il est classé automatiquement.</> },
+        r: <>Oui, sans supplément. Si votre entreprise fait de la climatisation, le Cerfa 15497 se crée depuis l’intervention : le client, l’adresse et la date sont repris, et votre bloc « Opérateur » n’est saisi qu’une fois. L’assistant suit le formulaire officiel en cinq étapes, calcule l’équivalent CO₂ et la fréquence du contrôle d’étanchéité, recueille les signatures au doigt, puis vous envoyez le PDF au client par e-mail. Chaque fiche est classée et se télécharge à tout moment.</> },
       { q: "Puis-je reprendre mes clients depuis Excel ?",
         r: <>Oui. Vous importez votre fichier Excel, et un fichier d’exemple vous montre les colonnes attendues. Si vous importez de nouveau un fichier, les fiches existantes sont complétées et non créées en double.</> },
       { q: "Puis-je voir le planning dans mon agenda ?",
