@@ -36,7 +36,7 @@ const BUREAU: Planche[] = [
   { nom: "bureau-interventions", titre: "Les interventions", alt: "La liste des interventions",
     texte: "Trois onglets : à faire, en cours, terminées. Les interventions sont rangées par date, la plus ancienne en haut, pour qu’un retard se voie tout de suite. Chaque ligne indique le client, l’adresse et le numéro." },
   { nom: "bureau-fiche", titre: "Une intervention", alt: "La fiche d’une intervention",
-    texte: "Tout tient sur une page : le client, le travail à faire, le temps passé, le matériel, les photos et le rapport." },
+    texte: "Tout tient sur une page : le client, le travail à faire, le temps passé, le matériel, les photos et le rapport. Une frise montre où elle en est, de la prise de rendez-vous à la facture." },
   { nom: "bureau-devis", titre: "Les devis", alt: "La liste des devis",
     texte: "Du rendez-vous à l’acceptation, chaque devis a son étape, son responsable et son échéance. Trois onglets les séparent : en cours, acceptés, refusés. Un devis qui attend trop longtemps passe au rouge." },
   { nom: "bureau-sav", titre: "Le SAV", alt: "La liste des SAV",
@@ -51,9 +51,9 @@ const BUREAU: Planche[] = [
 
 const TELEPHONE: Planche[] = [
   { nom: "tel-accueil", titre: "Le dirigeant", alt: "L’accueil au téléphone",
-    texte: "La journée de l’équipe, heure par heure. Un geste suffit pour appeler le client ou lancer l’itinéraire. Les jours suivants sont affichés en dessous." },
+    texte: "La journée de chacun, heure par heure. Sous chaque intervention : Appeler, Itinéraire et, s’il y en a un, le bon. Les jours suivants sont affichés en dessous." },
   { nom: "tel-tech-liste", titre: "Le technicien", alt: "Les interventions du technicien",
-    texte: "Il ne voit que ses interventions, et peut appeler le client ou lancer l’itinéraire en un geste. Son téléphone le prévient quand une intervention lui est confiée ou déplacée." },
+    texte: "Il ne voit que ses interventions. Une carte ouvre la fiche, où il appelle le client ou lance l’itinéraire en un geste. Son téléphone le prévient quand une intervention lui est confiée ou déplacée." },
   { nom: "tel-tech-acces", titre: "Sur place", alt: "La fiche avec les codes d’accès",
     texte: "Il a le digicode et le numéro du gardien, sans appeler le bureau." },
   { nom: "tel-tech-encours", titre: "Le travail fait", alt: "Une intervention en cours",
