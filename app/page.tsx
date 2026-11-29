@@ -21,7 +21,7 @@ export default function Accueil() {
       {/* ---------- Accroche ---------- */}
       <section className="in accroche">
         <span className="cap cap--bleu">Électricité · climatisation</span>
-        <h1>Du dépannage à la facture, sans rien oublier.</h1>
+        <h1>La gestion d’interventions qui n’oublie rien.</h1>
         <p className="accroche__sous">
           Pelse organise les interventions, le planning et le travail sur le terrain des petites entreprises
           d’électricité et de climatisation.<span className="accroche__plus"> Vous voyez d’un coup d’œil qui fait quoi cette semaine, ce qui a pris

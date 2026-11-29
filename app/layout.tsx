@@ -11,7 +11,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE),
   title: "Pelse — Gestion d’interventions pour l’électricité et la climatisation",
   description:
-    "Du dépannage à la facture, sans rien oublier. Pelse organise les interventions, "
+    "La gestion d’interventions qui n’oublie rien. Pelse organise les interventions, "
     + "le planning et le travail sur le terrain des petites entreprises d’électricité et de climatisation. "
     + "Essai gratuit de 7 jours, sans engagement.",
   applicationName: "Pelse",
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     locale: "fr_FR",
     url: SITE,
     siteName: "Pelse",
-    title: "Pelse — Du dépannage à la facture, sans rien oublier.",
+    title: "Pelse — La gestion d’interventions qui n’oublie rien.",
     description:
       "Le logiciel de gestion d’interventions des petites entreprises d’électricité et de climatisation. "
       + "Essai gratuit de 7 jours, sans engagement.",
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Pelse — Du dépannage à la facture, sans rien oublier.",
+    title: "Pelse — La gestion d’interventions qui n’oublie rien.",
     description: "Gestion d’interventions pour les petites entreprises d’électricité et de climatisation.",
     images: ["/og.png"],
   },
