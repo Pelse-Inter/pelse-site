@@ -151,9 +151,26 @@ p { margin: 0; }
    prévue pour lui. */
 .vitrine .tel { position: absolute; right: -12px; bottom: -44px; width: min(230px, 26%); }
 @media (max-width: 720px) {
-  .accroche { padding-top: 36px; }
-  .vitrine { margin-top: 32px; margin-right: 22px; margin-bottom: 26vw; }
+  /* L'IMAGE DÈS LE PREMIER ÉCRAN (29/11/2026, capture du dirigeant : « on ne
+     voit pas l'image tant qu'on ne descend pas »). Au téléphone, le haut se
+     resserre : un titre un cran plus petit, la première phrase seule, un seul
+     bouton (« Découvrir » est déjà dans l'en-tête). */
+  .accroche { padding-top: 20px; }
+  .accroche h1 { font-size: 34px; margin: 14px auto 12px; }
+  .accroche__sous { font-size: 16.5px; margin-bottom: 18px; }
+  .accroche__plus { display: none; }
+  .accroche__actions .btn--doux { display: none; }
+  .accroche__mention { margin-top: 10px; font-size: 13px; }
+  .vitrine { margin-top: 22px; margin-right: 22px; margin-bottom: 26vw; }
   .vitrine .tel { width: 36%; right: -22px; top: 12%; bottom: auto; }
+/* Les écrans courts (iPhone SE) : le bandeau « Électricité · climatisation »
+   s'efface, le titre se resserre encore — l'image reste au premier écran. */
+@media (max-width: 720px) and (max-height: 620px) {
+  .accroche { padding-top: 8px; }
+  .accroche > .cap { display: none; }
+  .accroche h1 { font-size: 30px; margin-top: 6px; }
+  .accroche__sous { font-size: 15.5px; margin-bottom: 14px; }
+}
 }
 
 /* ---------- Sections ---------- */
