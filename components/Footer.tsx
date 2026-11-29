@@ -8,7 +8,7 @@ export default function Footer() {
       <div className="in pied__in">
         <div className="pied__marque">
           <Logo taille={18} mot={false} />
-          <span>© {new Date().getFullYear()} Pelse · Du dépannage à la facture, sans rien oublier.</span>
+          <span>© {new Date().getFullYear()} Pelse · La gestion d’interventions qui n’oublie rien.</span>
         </div>
         <nav className="pied__nav" aria-label="Liens utiles">
           <Link href="/visite/">Découvrir l’application</Link>
