@@ -13,7 +13,7 @@ export const metadata: Metadata = {
   description:
     "Du dépannage à la facture, sans rien oublier. Pelse organise les interventions, "
     + "le planning et le travail sur le terrain des petites entreprises d’électricité et de climatisation. "
-    + "Essai gratuit de 7 jours, sans carte bancaire.",
+    + "Essai gratuit de 7 jours, sans engagement.",
   applicationName: "Pelse",
   authors: [{ name: "Pelse" }],
   alternates: { canonical: "/" },
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     title: "Pelse — Du dépannage à la facture, sans rien oublier.",
     description:
       "Le logiciel de gestion d’interventions des petites entreprises d’électricité et de climatisation. "
-      + "Essai gratuit de 7 jours, sans carte bancaire.",
+      + "Essai gratuit de 7 jours, sans engagement.",
     images: [{
       url: "/og.png", width: 1200, height: 630,
       alt: "L’accueil de Pelse : aujourd’hui, demain, cette semaine, plus tard.",

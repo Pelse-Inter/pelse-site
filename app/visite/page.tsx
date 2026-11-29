@@ -32,7 +32,7 @@ const BUREAU: Planche[] = [
   { nom: "bureau-accueil", titre: "L’accueil", alt: "L’accueil : aujourd’hui, demain, cette semaine, plus tard",
     texte: "Aujourd’hui, demain, cette semaine, plus tard : vous voyez d’un coup d’œil ce qui est prévu pour l’équipe. Une pastille par personne permet de n’afficher que ses interventions." },
   { nom: "bureau-planning", titre: "Le planning", alt: "Le planning de la semaine",
-    texte: "Chaque intervention est à son heure, avec une couleur par technicien. Les devis et les SAV y ont aussi leur bloc, comme les congés et les réunions. Une intervention se déplace en la faisant glisser." },
+    texte: "Chaque intervention est à son heure, avec une couleur par technicien. Les devis et les SAV y ont aussi leur bloc, comme les congés et les réunions. Pour déplacer une intervention, il suffit de la faire glisser." },
   { nom: "bureau-interventions", titre: "Les interventions", alt: "La liste des interventions",
     texte: "Trois onglets : à faire, en cours, terminées. Les interventions sont rangées par date, la plus ancienne en haut, pour qu’un retard se voie tout de suite. Chaque ligne indique le client, l’adresse et le numéro." },
   { nom: "bureau-fiche", titre: "Une intervention", alt: "La fiche d’une intervention",
@@ -53,7 +53,7 @@ const TELEPHONE: Planche[] = [
   { nom: "tel-accueil", titre: "Le dirigeant", alt: "L’accueil au téléphone",
     texte: "La journée de chacun, heure par heure. Sous chaque intervention : Appeler, Itinéraire et, s’il y en a un, le bon. Les jours suivants sont affichés en dessous." },
   { nom: "tel-tech-liste", titre: "Le technicien", alt: "Les interventions du technicien",
-    texte: "Il ne voit que ses interventions. Une carte ouvre la fiche, où il appelle le client ou lance l’itinéraire en un geste. Son téléphone le prévient quand une intervention lui est confiée ou déplacée." },
+    texte: "Il ne voit que ses interventions. D’un appui sur une carte, il ouvre la fiche, où il appelle le client ou lance l’itinéraire en un geste. Son téléphone le prévient quand une intervention lui est confiée ou déplacée." },
   { nom: "tel-tech-acces", titre: "Sur place", alt: "La fiche avec les codes d’accès",
     texte: "Il a le digicode et le numéro du gardien, sans appeler le bureau." },
   { nom: "tel-tech-encours", titre: "Le travail fait", alt: "Une intervention en cours",
@@ -118,7 +118,7 @@ export default function Visite() {
         <div className="planches planches--doc">
           <figure className="planche" data-reveal>
             <Document nom="doc-rapport" alt="Un rapport d’intervention en PDF" />
-            <figcaption><b>Le rapport d’intervention.</b> Il est signé sur place et envoyé en PDF, à votre logo.</figcaption>
+            <figcaption><b>Le rapport d’intervention.</b> Signé sur place, il part en PDF, à votre en-tête.</figcaption>
           </figure>
           <figure className="planche" data-reveal>
             <Document nom="doc-cerfa" alt="Le Cerfa 15497 rempli" />
@@ -145,7 +145,7 @@ export default function Visite() {
 
       <section className="fin">
         <h2>Le plus simple est d’essayer.</h2>
-        <p>Sept jours d’essai, sans carte bancaire, avec vos vraies interventions.</p>
+        <p>Sept jours d’essai avec vos vraies interventions, sans rien payer.</p>
         <a className="btn" href={INSCRIPTION}>Essayer 7 jours gratuitement</a>
       </section>
     </main>
