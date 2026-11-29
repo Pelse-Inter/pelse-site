@@ -31,7 +31,7 @@ export default function Accueil() {
           <a className="btn btn--plein" href={INSCRIPTION}>Essayer 7 jours gratuitement</a>
           <Link className="btn btn--doux" href="/visite/">Découvrir l’application</Link>
         </div>
-        <p className="accroche__mention"><span>Sans engagement</span> · <span>Sans carte bancaire</span> · <span>Jusqu’à 10 utilisateurs</span></p>
+        <p className="accroche__mention"><span>Sans engagement</span> · <span>0 € pendant 7 jours</span> · <span>Jusqu’à 10 utilisateurs</span></p>
         <div className="vitrine" data-reveal>
           <Ecran nom="bureau-accueil" prioritaire tailles="(max-width: 1180px) 100vw, 1120px"
                  alt="L’accueil de Pelse sur ordinateur : aujourd’hui, demain, cette semaine, plus tard" />
@@ -117,7 +117,7 @@ export default function Accueil() {
           <div className="etape__txt">
             <span className="cap cap--vert">Terminée ✓</span><span className="etape__num">4 / 5</span>
             <h3>Le rapport s’envoie en un geste, le Cerfa aussi</h3>
-            <p>Une fois signé sur place, le rapport d’intervention devient un PDF à votre logo, que vous envoyez au client en un geste. En climatisation, le Cerfa 15497 se remplit à partir de l’intervention (<a href="#cerfa">voir plus bas</a>).</p>
+            <p>Signé sur place, le rapport d’intervention devient un PDF à votre en-tête, que vous envoyez au client en un geste. En climatisation, le Cerfa 15497 se remplit à partir de l’intervention (<a href="#cerfa">voir plus bas</a>).</p>
           </div>
           <div className="etape__docs">
             <Document nom="doc-rapport" alt="Un rapport d’intervention en PDF" />
@@ -213,7 +213,7 @@ export default function Accueil() {
           <h2>Conçu dans une entreprise d’électricité, utilisé tous les jours.</h2>
           <p>
             Pelse est né dans une entreprise d’électricité et de climatisation de la Drôme. Chaque écran a d’abord servi
-            chez nous, pour les dépannages du matin, sur les chantiers et au bureau le soir, avant d’arriver chez vous.
+            chez nous — aux dépannages du matin, sur les chantiers, au bureau le soir — avant d’arriver chez vous.
             Quand quelque chose nous gêne, nous le corrigeons : c’est aussi notre outil.
           </p>
         </div>
@@ -229,7 +229,7 @@ export default function Accueil() {
           <p>
             Vous avez déjà un logiciel de facturation qui vous convient, et Pelse ne le remplace pas. Il s’occupe de
             tout ce qui se passe avant : le dépannage, le chantier, le travail sur le terrain et le suivi, jusqu’au
-            moment de facturer, sans que rien soit oublié en chemin.
+            moment de facturer, sans que rien ne soit oublié en chemin.
           </p>
         </div>
       </section>
@@ -241,7 +241,7 @@ export default function Accueil() {
         <p className="section__intro">Il n’y a ni version limitée, ni prix par technicien, ni option payante.</p>
         <div className="tarif">
           <div className="feuille">
-            <h3 style={{ margin: 0 }}>Ce qui est compris</h3>
+            <h3 style={{ margin: 0 }}>Tout est inclus</h3>
             <ul className="liste">
               <li>Les interventions, le planning et la semaine de l’équipe</li>
               <li>L’application du technicien, même sans connexion</li>
@@ -263,7 +263,7 @@ export default function Accueil() {
       {/* ---------- Dernier appel ---------- */}
       <section className="fin" data-reveal>
         <h2>Essayez avec vos vraies interventions.</h2>
-        <p>Vous avez sept jours, sans carte bancaire. Si Pelse ne vous convient pas, vous fermez votre compte vous-même.</p>
+        <p>Vous avez sept jours, et rien n’est prélevé avant la fin. Si Pelse ne vous convient pas, vous résiliez en un clic.</p>
         <a className="btn" href={INSCRIPTION}>Essayer 7 jours gratuitement</a>
         <br />
         <Link className="fin__lien" href="/visite/">Ou commencez par faire le tour de l’application →</Link>

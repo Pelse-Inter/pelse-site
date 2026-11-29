@@ -3,7 +3,7 @@ import { CONTACT, INSCRIPTION } from "../../components/liens";
 
 export const metadata: Metadata = {
   title: "Questions fréquentes — Pelse",
-  description: "Tarif, essai, appareils, techniciens, données : des réponses courtes aux questions que l'on nous pose.",
+  description: "Tarif, essai, appareils, techniciens, données : des réponses courtes aux questions que l’on nous pose.",
   robots: { index: true, follow: true },
 };
 
@@ -29,9 +29,9 @@ const THEMES: { titre: string; questions: QR[] }[] = [
       { q: "Combien coûte Pelse ?",
         r: <>Il y a un seul tarif : 20 € HT par mois et par entreprise, tout compris, jusqu’à 10 utilisateurs. Il n’y a ni prix par technicien ni option payante. Votre équipe est plus nombreuse ? Écrivez-nous, nous vous proposerons une offre adaptée.</> },
       { q: "Comment se passe l’essai ?",
-        r: <>Vous avez sept jours pour tout essayer, sans carte bancaire. <a href={INSCRIPTION}>Créez votre compte</a> en une minute.</> },
-      { q: "Que se passe-t-il à la fin de l’essai si je ne m’abonne pas ?",
-        r: <>Votre compte passe en lecture seule. Rien n’est effacé : vous pouvez toujours consulter vos interventions, vos clients et vos documents. Vous vous abonnez quand vous le souhaitez, et tout redevient modifiable.</> },
+        r: <>Vous avez sept jours pour tout essayer. Votre carte est demandée à l’inscription, mais rien n’est prélevé avant la fin de l’essai. <a href={INSCRIPTION}>Créez votre compte</a> en une minute.</> },
+      { q: "Et si Pelse ne me convient pas ?",
+        r: <>Résiliez avant la fin des sept jours, depuis l’application : rien n’est prélevé. Vos données restent consultables et exportables pendant 30 jours, puis elles sont supprimées.</> },
       { q: "Suis-je engagé ?",
         r: <>Non. L’abonnement est sans engagement et se résilie en un clic depuis l’application.</> },
     ],
