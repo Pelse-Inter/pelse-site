@@ -24,8 +24,8 @@ export default function Accueil() {
         <h1>Du dépannage à la facture, sans rien oublier.</h1>
         <p className="accroche__sous">
           Pelse organise les interventions, le planning et le travail sur le terrain des petites entreprises
-          d’électricité et de climatisation. Vous voyez d’un coup d’œil qui fait quoi cette semaine, ce qui a pris
-          du retard et ce qui reste à facturer, au bureau comme sur le chantier.
+          d’électricité et de climatisation.<span className="accroche__plus"> Vous voyez d’un coup d’œil qui fait quoi cette semaine, ce qui a pris
+          du retard et ce qui reste à facturer, au bureau comme sur le chantier.</span>
         </p>
         <div className="accroche__actions">
           <a className="btn btn--plein" href={INSCRIPTION}>Essayer 7 jours gratuitement</a>
