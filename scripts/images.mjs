@@ -50,6 +50,7 @@ const ORIGINES = {
   "tel-tech-planning": "3-mobile-technicien/03-planning",
   "tel-tech-encours": "3-mobile-technicien/06-intervention-en-cours",
   "tel-tech-chantier": "3-mobile-technicien/07-chantier-journal",
+  "tel-cerfa": "2-mobile-dirigeant/08-cerfa-assistant",
   "doc-rapport": "5-pdf/rapport-intervention",           "doc-cerfa": "5-pdf/cerfa-15497",
 };
 // Bureau : 1600 et 800 px (srcset). Téléphone : 750 px, sa largeur réelle

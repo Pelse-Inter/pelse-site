@@ -45,7 +45,7 @@ export default function Accueil() {
         <h2>Vous connaissez sûrement ces trois situations.</h2>
         <div className="feuilles">
           <div className="feuille">
-            <span className="cap cap--orange">À planifier</span>
+            <span className="cap cap--jaune">À planifier</span>
             <h3>Le dépannage noté sur un coin de bureau</h3>
             <p>On le retrouve trois semaines plus tard, quand le client rappelle. Entre-temps, personne ne savait qu’il fallait y aller.</p>
           </div>
@@ -71,8 +71,8 @@ export default function Accueil() {
           quand elle apparaît, c’est qu’une action vous attend.
         </p>
         <div className="rail" aria-hidden="true">
-          <span className="cap cap--orange">À planifier</span><span className="fl" />
-          <span className="cap cap--violet">Planifiée</span><span className="fl" />
+          <span className="cap cap--jaune">À planifier</span><span className="fl" />
+          <span className="cap cap--sarcelle">Planifiée</span><span className="fl" />
           <span className="cap cap--ciel">En cours</span><span className="fl" />
           <span className="cap cap--vert">Terminée ✓</span><span className="fl" />
           <span className="cap cap--gris">À facturer</span>
@@ -80,7 +80,7 @@ export default function Accueil() {
 
         <div className="etape" data-reveal>
           <div className="etape__txt">
-            <span className="cap cap--orange">À planifier</span><span className="etape__num">1 / 5</span>
+            <span className="cap cap--jaune">À planifier</span><span className="etape__num">1 / 5</span>
             <h3>Aucun dépannage ne reste sur un coin de bureau</h3>
             <p>Chaque appel devient une intervention. Tant qu’elle n’a pas de date, elle reste « à planifier », et elle passe au rouge si elle attend trop longtemps.</p>
             <p>La liste est rangée par date, la plus ancienne en haut : un retard se voit tout de suite.</p>
@@ -91,7 +91,7 @@ export default function Accueil() {
 
         <div className="etape etape--inv" data-reveal>
           <div className="etape__txt">
-            <span className="cap cap--violet">Planifiée</span><span className="etape__num">2 / 5</span>
+            <span className="cap cap--sarcelle">Planifiée</span><span className="etape__num">2 / 5</span>
             <h3>Vous savez qui fait quoi cette semaine, et où il reste de la place</h3>
             <p>Le planning place chaque intervention à son heure, avec une couleur par technicien. Les congés et les réunions y figurent aussi, et les chantiers s’étendent sur plusieurs jours.</p>
             <p>Vous pouvez aussi afficher ce planning dans votre agenda habituel, en lecture seule.</p>
@@ -145,20 +145,65 @@ export default function Accueil() {
             <span className="cap cap--ciel">Climatisation</span>
             <h2>Le Cerfa 15497, sans rien recopier.</h2>
             <p className="section__intro">
-              Chaque intervention sur une installation frigorifique doit avoir sa fiche d’intervention. Pelse la
-              remplit pour vous, sur le formulaire officiel.
+              Chaque intervention sur un équipement qui contient du fluide frigorigène doit avoir sa fiche
+              d’intervention, le Cerfa 15497. Pelse vous guide en cinq étapes, dans l’ordre du formulaire officiel, et
+              le remplit pour vous.
             </p>
-            <ul className="liste">
-              <li>Votre bloc « Opérateur » (raison sociale, SIRET, attestation de capacité, détecteur) est renseigné une seule fois.</li>
-              <li>Le client, l’équipement et l’intervention sont repris de la fiche : vous n’avez rien à ressaisir.</li>
-              <li>Le PDF officiel est prêt à signer, et vous l’envoyez au client en un geste.</li>
-              <li>Chaque Cerfa est classé, et vous le retrouvez en un instant.</li>
-            </ul>
+            <ol className="cerfa__etapes" aria-label="Les cinq étapes">
+              <li><b>1</b> Nature de l’opération</li>
+              <li><b>2</b> Détenteur et lieu</li>
+              <li><b>3</b> Équipement et fluide</li>
+              <li><b>4</b> Résultat</li>
+              <li><b>5</b> Signatures</li>
+            </ol>
           </div>
           <div className="cerfa__docs">
+            <Telephone nom="tel-cerfa" alt="L’assistant Cerfa au téléphone : 8 kg de R410A, soit 16,7 tonnes équivalent CO₂" />
             <Document nom="doc-cerfa" alt="Le Cerfa 15497 rempli par Pelse, sur le formulaire officiel" />
           </div>
         </div>
+
+        <div className="feuilles feuilles--deux">
+          <div className="feuille">
+            <span className="cap cap--marine">Étape 1</span>
+            <h3>La nature décide du reste</h3>
+            <p>
+              Assemblage, mise en service, maintenance, contrôle d’étanchéité, démantèlement… Vous en cochez une ou
+              plusieurs, comme sur le papier. Pelse ne vous demande ensuite que les cases qui les concernent, et vous
+              signale ce qui manque avant la signature, comme la quantité de fluide récupérée lors d’un démantèlement.
+            </p>
+          </div>
+          <div className="feuille">
+            <span className="cap cap--ciel">Étape 3</span>
+            <h3>Pelse fait les calculs</h3>
+            <p>
+              Vous choisissez le fluide et la charge. L’équivalent CO₂ et la fréquence du contrôle d’étanchéité
+              s’affichent tout seuls, selon le règlement européen sur les gaz fluorés : tous les 12, 6 ou 3 mois, deux
+              fois moins souvent avec un détecteur de fuite. Pour le fluide récupéré, le bon contenant est indiqué.
+            </p>
+          </div>
+          <div className="feuille">
+            <span className="cap cap--jaune">Rien à ressaisir</span>
+            <h3>Tout vient de l’intervention</h3>
+            <p>
+              Créé depuis l’intervention, le Cerfa reprend le client, l’adresse, la date et le technicien. Votre bloc
+              « Opérateur » (raison sociale, SIRET, attestation de capacité, détecteur) est saisi une fois pour toutes.
+              La numérotation continue la vôtre : à la première fiche, vous indiquez le numéro de départ.
+            </p>
+          </div>
+          <div className="feuille">
+            <span className="cap cap--vert">Étape 5 ✓</span>
+            <h3>Signé, envoyé, classé</h3>
+            <p>
+              Le détenteur et l’opérateur signent au doigt, sur le téléphone. Le PDF officiel est prêt, et vous
+              l’envoyez au client par e-mail en un geste. Tous vos Cerfa sont classés : vous les retrouvez par client
+              ou par numéro, et vous pouvez les télécharger en PDF à tout moment.
+            </p>
+          </div>
+        </div>
+        <p className="cerfa__note">
+          Le Cerfa est inclus dans l’abonnement. Il n’apparaît que si votre entreprise fait de la climatisation.
+        </p>
       </section>
 
       {/* ---------- D'où vient Pelse ---------- */}
