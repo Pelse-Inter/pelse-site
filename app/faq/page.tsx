@@ -27,7 +27,7 @@ const THEMES: { titre: string; questions: QR[] }[] = [
     titre: "Tarif et essai",
     questions: [
       { q: "Combien coûte Pelse ?",
-        r: <>Il y a un seul tarif : 20 € HT par mois et par entreprise, tout compris, jusqu’à 20 utilisateurs. Il n’y a ni prix par technicien ni option payante.</> },
+        r: <>Il y a un seul tarif : 20 € HT par mois et par entreprise, tout compris, jusqu’à 10 utilisateurs. Il n’y a ni prix par technicien ni option payante. Votre équipe est plus nombreuse ? Écrivez-nous, nous vous proposerons une offre adaptée.</> },
       { q: "Comment se passe l’essai ?",
         r: <>Vous avez sept jours pour tout essayer, sans carte bancaire. <a href={INSCRIPTION}>Créez votre compte</a> en une minute.</> },
       { q: "Que se passe-t-il à la fin de l’essai si je ne m’abonne pas ?",
