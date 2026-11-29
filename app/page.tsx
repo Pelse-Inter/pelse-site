@@ -31,7 +31,7 @@ export default function Accueil() {
           <a className="btn btn--plein" href={INSCRIPTION}>Essayer 7 jours gratuitement</a>
           <Link className="btn btn--doux" href="/visite/">Découvrir l’application</Link>
         </div>
-        <p className="accroche__mention"><span>Sans engagement</span> · <span>Sans carte bancaire</span> · <span>Jusqu’à 20 utilisateurs</span></p>
+        <p className="accroche__mention"><span>Sans engagement</span> · <span>Sans carte bancaire</span> · <span>Jusqu’à 10 utilisateurs</span></p>
         <div className="vitrine" data-reveal>
           <Ecran nom="bureau-accueil" prioritaire tailles="(max-width: 1180px) 100vw, 1120px"
                  alt="L’accueil de Pelse sur ordinateur : aujourd’hui, demain, cette semaine, plus tard" />
@@ -208,7 +208,7 @@ export default function Accueil() {
           </div>
           <div className="feuille">
             <div className="tarif__prix">20 € <small>HT / mois</small></div>
-            <p className="tarif__precision">Par entreprise, jusqu’à 20 utilisateurs.</p>
+            <p className="tarif__precision">Par entreprise, jusqu’à 10 utilisateurs. Une équipe plus grande ? Écrivez-nous.</p>
             <a className="btn btn--plein btn--bloc" href={INSCRIPTION}>Essayer 7 jours gratuitement</a>
             <p className="tarif__note">Sans engagement : vous résiliez en un clic depuis l’application.</p>
           </div>
