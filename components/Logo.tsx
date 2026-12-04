@@ -1,7 +1,8 @@
 // ============================================================
 // Le logo de Pelse — le VRAI, celui de l'application.
 //
-// Un seul tracé SVG en `currentColor` : il suit la couleur du texte, se
+// Le carré bleu de la marque (`--marque`, #1E40AF, le bleu de l'icône de
+// l'app depuis le 04/12/2026) et le symbole blanc. En SVG : il se
 // redimensionne sans jamais devenir flou, et pèse quelques octets. La
 // géométrie est reprise telle quelle de l'app (app/pelse-logo.tsx), pour que
 // le site et le logiciel montrent exactement la même marque.
@@ -14,9 +15,10 @@
 // ============================================================
 export function Marque({ taille = 26 }: { taille?: number }) {
   return (
-    <svg width={taille} height={taille} viewBox="0 0 640 640" fill="currentColor"
+    <svg width={taille} height={taille} viewBox="0 0 640 640"
          aria-hidden="true" focusable="false">
-      <path d="M205 135 H495 V540 H405 V225 H295 V465 H140 V375 H205 Z" />
+      <rect width="640" height="640" rx="148" fill="var(--marque)" />
+      <path d="M205 135 H495 V540 H405 V225 H295 V465 H140 V375 H205 Z" fill="var(--sur-marque)" />
     </svg>
   );
 }
