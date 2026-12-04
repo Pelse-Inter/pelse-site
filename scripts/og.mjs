@@ -34,7 +34,7 @@ p { margin: 22px 0 0; font-size: 22px; line-height: 1.4; color: #5f6778; }
 .ecran img { display: block; width: 100%; }
 </style></head><body>
 <div class="txt">
-  <div class="marque"><svg viewBox="0 0 640 640"><rect width="640" height="640" rx="148" fill="#0F2557"/>
+  <div class="marque"><svg viewBox="0 0 640 640"><rect width="640" height="640" rx="148" fill="#1D4ED8"/>
     <path d="M205 135 H495 V540 H405 V225 H295 V465 H140 V375 H205 Z" fill="#fff"/></svg>Pelse</div>
   <span class="cap">Électricité · climatisation</span>
   <h1>La gestion d’interventions qui n’oublie rien.</h1>
