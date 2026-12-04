@@ -1,7 +1,7 @@
 // ============================================================
 // Le logo de Pelse — le VRAI, celui de l'application.
 //
-// Le carré bleu de la marque (`--marque`, #1E40AF, le bleu de l'icône de
+// Le carré bleu de la marque (`--marque`, #0F2557, le marine profond de l'icône de
 // l'app depuis le 04/12/2026) et le symbole blanc. En SVG : il se
 // redimensionne sans jamais devenir flou, et pèse quelques octets. La
 // géométrie est reprise telle quelle de l'app (app/pelse-logo.tsx), pour que
