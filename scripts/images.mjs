@@ -97,13 +97,13 @@ for (const [nom, largeurs] of PLAN) {
 // du texte, que sharp ne sait pas composer proprement.
 
 // ---------- Favicon ----------
-// Le logo de Pelse est un carré bleu (#0F2557, le bleu de l’icône de l’app) au P blanc. On le dessine ici
+// Le logo de Pelse est un carré bleu (#1D4ED8, le bleu de l’icône de l’app) au P blanc. On le dessine ici
 // plutôt que de dépendre d'un fichier : c'est la même forme que dans l'app,
 // et elle tient en dix lignes.
 {
   // Le VRAI symbole, repris de l'application — même tracé, même marque.
   const svg = Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="512" height="512">
-    <rect width="640" height="640" rx="148" fill="#0F2557"/>
+    <rect width="640" height="640" rx="148" fill="#1D4ED8"/>
     <path d="M205 135 H495 V540 H405 V225 H295 V465 H140 V375 H205 Z" fill="#FFFFFF"/>
   </svg>`);
   await sharp(svg).png().toFile("public/icon.png");
