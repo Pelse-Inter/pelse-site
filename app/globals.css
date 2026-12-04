@@ -33,6 +33,8 @@
   --bg: #ffffff;  --sf: #ffffff;  --s2: #f1f1ef;  --bd: #e4e4e1;
   --tx: #18181b;  --t2: #5f6778;  --t3: #646c7d;
   --acc: #1d4ed8; --acc-h: #1e40af;
+  /* La marque : le carré du logo, comme l'icône de l'app (04/12/2026). */
+  --marque: #1e40af; --sur-marque: #ffffff;
   --sh:   0 0 0 1px var(--bd);
   --sh-l: 0 0 0 1px var(--bd), 0 24px 60px rgba(20, 30, 60, .10);
   /* Les capsules des groupes (palette « 18e » de l'app). */
