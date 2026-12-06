@@ -102,8 +102,8 @@ for (const [nom, largeurs] of PLAN) {
 // et elle tient en dix lignes.
 {
   // Le VRAI symbole, repris de l'application — même tracé, même marque.
-  const svg = Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="512" height="512">
-    <rect width="640" height="640" rx="148" fill="#1D4ED8"/>
+  const svg = Buffer.from(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="-265 -266 1173 1173" width="512" height="512">
+    <rect x="-265" y="-266" width="1173" height="1173" rx="271" fill="#1D4ED8"/>
     <path d="M205 135 H495 V540 H405 V225 H295 V465 H140 V375 H205 Z" fill="#FFFFFF"/>
   </svg>`);
   await sharp(svg).png().toFile("public/icon.png");

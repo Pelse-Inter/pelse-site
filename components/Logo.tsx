@@ -7,6 +7,11 @@
 // géométrie est reprise telle quelle de l'app (app/pelse-logo.tsx), pour que
 // le site et le logiciel montrent exactement la même marque.
 //
+// LE CADRE DE L'ICÔNE (06/12/2026, « le logo est pas bon sur pelse.fr ») :
+// le symbole tient 30 % de la largeur, centré, comme sur l'icône de l'app et
+// dans l'app depuis le 05/12 (viewBox agrandi, pelse/app/pelse-logo.tsx).
+// Avec le cadre 0 0 640 640, il en prenait 55 %.
+//
 // Un seul tracé et non des rectangles juxtaposés : des bords partagés
 // laisseraient un fin liseré d'anticrénelage entre les formes.
 //
@@ -15,9 +20,9 @@
 // ============================================================
 export function Marque({ taille = 26 }: { taille?: number }) {
   return (
-    <svg width={taille} height={taille} viewBox="0 0 640 640"
+    <svg width={taille} height={taille} viewBox="-265 -266 1173 1173"
          aria-hidden="true" focusable="false">
-      <rect width="640" height="640" rx="148" fill="var(--marque)" />
+      <rect x="-265" y="-266" width="1173" height="1173" rx="271" fill="var(--marque)" />
       <path d="M205 135 H495 V540 H405 V225 H295 V465 H140 V375 H205 Z" fill="var(--sur-marque)" />
     </svg>
   );
