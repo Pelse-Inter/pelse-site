@@ -36,7 +36,7 @@ const BUREAU: Planche[] = [
   { nom: "bureau-interventions", titre: "Les interventions", alt: "La liste des interventions",
     texte: "Trois onglets : à faire, en cours, terminées. Les interventions sont rangées par date, la plus ancienne en haut, pour qu’un retard se voie tout de suite. Chaque ligne indique le client, l’adresse et le numéro." },
   { nom: "bureau-fiche", titre: "Une intervention", alt: "La fiche d’une intervention",
-    texte: "Tout tient sur une page : le client, le travail à faire, le temps passé, le matériel, les photos et le rapport. Une frise montre où elle en est, de la prise de rendez-vous à la facture." },
+    texte: "Tout tient sur une page : le client, le travail à faire, le temps passé, le matériel, les photos et le rapport. Une frise montre où elle en est, de la prise de rendez-vous au travail terminé." },
   { nom: "bureau-devis", titre: "Les devis", alt: "La liste des devis",
     texte: "Du rendez-vous à l’acceptation, chaque devis a son étape, son responsable et son échéance. Trois onglets les séparent : en cours, acceptés, refusés. Un devis qui attend trop longtemps passe au rouge." },
   { nom: "bureau-sav", titre: "Le SAV", alt: "La liste des SAV",

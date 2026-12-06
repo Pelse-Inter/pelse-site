@@ -65,7 +65,7 @@ export default function Accueil() {
       {/* ---------- Le parcours d'une intervention ---------- */}
       <section id="parcours" className="in section">
         <span className="cap cap--marine">Le parcours</span>
-        <h2>Pelse suit chaque intervention, de l’appel du client à la facture.</h2>
+        <h2>Pelse suit chaque intervention, de l’appel du client au travail terminé.</h2>
         <p className="section__intro">
           Il y a cinq étapes. À chacune, l’application vous montre ce que vous avez à faire. La couleur est rare :
           quand elle apparaît, c’est qu’une action vous attend.
