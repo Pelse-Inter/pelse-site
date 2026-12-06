@@ -72,8 +72,8 @@ export default function Accueil() {
         </p>
         <div className="rail" aria-hidden="true">
           <span className="cap cap--jaune">À planifier</span><span className="fl" />
-          <span className="cap cap--sarcelle">Planifiée</span><span className="fl" />
-          <span className="cap cap--ciel">En cours</span><span className="fl" />
+          <span className="cap cap--planifiee">Planifiée</span><span className="fl" />
+          <span className="cap cap--sarcelle">En cours</span><span className="fl" />
           <span className="cap cap--vert">Terminée ✓</span><span className="fl" />
           <span className="cap cap--gris">À facturer</span>
         </div>
@@ -91,7 +91,7 @@ export default function Accueil() {
 
         <div className="etape etape--inv" data-reveal>
           <div className="etape__txt">
-            <span className="cap cap--sarcelle">Planifiée</span><span className="etape__num">2 / 5</span>
+            <span className="cap cap--planifiee">Planifiée</span><span className="etape__num">2 / 5</span>
             <h3>Vous savez qui fait quoi cette semaine, et où il reste de la place</h3>
             <p>Le planning place chaque intervention à son heure, avec une couleur par technicien. Les congés et les réunions y figurent aussi, et les chantiers s’étendent sur plusieurs jours.</p>
             <p>Vous pouvez aussi afficher ce planning dans votre agenda habituel, en lecture seule.</p>
@@ -102,7 +102,7 @@ export default function Accueil() {
 
         <div className="etape" data-reveal>
           <div className="etape__txt">
-            <span className="cap cap--ciel">En cours</span><span className="etape__num">3 / 5</span>
+            <span className="cap cap--sarcelle">En cours</span><span className="etape__num">3 / 5</span>
             <h3>Sur place, le technicien a tout sur son téléphone</h3>
             <p>Il y trouve sa journée, l’itinéraire, le digicode et le téléphone du gardien. Il note le travail réalisé et le matériel posé, prend des photos et fait signer le client, même sans réseau.</p>
             <p>Son téléphone le prévient quand une intervention lui est confiée ou déplacée. Il ne voit que ses interventions, et jamais les prix.</p>
