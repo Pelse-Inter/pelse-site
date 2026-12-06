@@ -45,7 +45,8 @@
   --orange-bg: #ffe6c7; --orange: #af4901;
   --jaune-bg: #fff0b8;  --jaune: #946200;
   --vert-bg: #dcf5e3;   --vert: #0b7b39;
-  --sarcelle-bg: #d4f2ee; --sarcelle: #0b6b63;   /* « Planifiée » dans l'app, depuis le 29/11 */
+  --sarcelle-bg: #d4f2ee; --sarcelle: #0b6b63;   /* « En cours » dans l'app, depuis le 06/12 (« Planifiée » avant) */
+  --planif-bg: #dbeafe;   --planif: #1d4ed8;     /* « Planifiée » dans l'app, bleu pâle depuis le 06/12 */
   --gris-bg: #dde1e7;   --gris: #4b5260;
 
   --large: 1180px;
@@ -99,6 +100,7 @@ p { margin: 0; }
 .cap--ciel   { background: var(--ciel-bg);   color: var(--ciel); }
 .cap--marine { background: var(--marine-bg); color: var(--marine); }
 .cap--sarcelle { background: var(--sarcelle-bg); color: var(--sarcelle); }
+.cap--planifiee { background: var(--planif-bg); color: var(--planif); }
 .cap--orange { background: var(--orange-bg); color: var(--orange); }
 .cap--jaune  { background: var(--jaune-bg);  color: var(--jaune); }
 .cap--vert   { background: var(--vert-bg);   color: var(--vert); }
